@@ -1,7 +1,6 @@
 
 dev:
-    # @go run cmd/api/main.go
-    air
+    CONFIG_PATH=config/local.yaml air
 
 build:
     @go build -o bin/api ./cmd/api
